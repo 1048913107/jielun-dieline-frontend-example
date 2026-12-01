@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A small, dependency-free frontend example for Jielun Dieline Library. Browse conceptual packaging cards, filter by structure, and open the free online dieline library.">
+  <meta name="color-scheme" content="light">
+  <title>Jielun Dieline Library — Frontend Example</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#catalogue">Skip to examples</a>
+  <header class="site-header wrap">
+    <a class="brand" href="https://www.isquare.xin/en/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=frontend_example" aria-label="Open Jielun Dieline Library">
+      <svg viewBox="0 0 32 32" width="32" height="32" fill="none" aria-hidden="true"><path d="m16 3 12 7v13l-12 7L4 23V10L16 3Zm0 14 12-7M16 17 4 10m12 7v13" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>
+      <span>Jielun <span class="brand-light">Dieline Library</span></span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About this example</a>
+      <a class="nav-cta" href="https://www.isquare.xin/en/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=frontend_example">Visit the library <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">A small, open frontend example</p>
+        <h1 id="hero-title">Your next package<br>starts with a structure.</h1>
+        <p class="hero-description">Explore a few packaging ideas below. For real templates, online sizing, sheet nesting and production downloads, visit Jielun Dieline Library.</p>
+        <a class="button button-primary" href="https://www.isquare.xin/en/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=frontend_example">Open the free dieline library <span aria-hidden="true">↗</span></a>
+        <p class="hero-note">DXF · SVG · layered PDF <span aria-hidden="true">/</span> Downloads currently need no sign-in.</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <span class="art-label">CHOOSE · CUSTOMISE · DOWNLOAD</span>
+        <svg viewBox="0 0 400 240" fill="none">
+          <path d="M145 73V42l12-12h85l13 12v31h42v95h-42v31l-13 12h-85l-12-12v-31h-42V73h42Z" class="concept-cut"/>
+          <path d="M145 73h110v95H145V73Zm55 0v95M103 73l-17 7v81l17 7m194-95 17 7v81l-17 7" class="concept-fold"/>
+          <path d="M145 42h110M145 199h110" class="concept-fold"/>
+          <circle cx="321" cy="44" r="20" fill="#e4ebff"/><path d="m313 44 6 6 10-12" stroke="#2455ed" stroke-width="3"/>
+        </svg>
+        <span class="art-caption">Concept illustration · not a production dieline</span>
+      </div>
+    </section>
+
+    <section class="catalogue wrap" id="catalogue" aria-labelledby="catalogue-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">Find a starting point</p><h2 id="catalogue-title">Packaging examples</h2></div>
+        <p id="result-count" role="status" aria-live="polite">6 examples</p>
+      </div>
+      <div class="catalogue-tools">
+        <label class="search-label" for="search">Search examples
+          <input id="search" type="search" placeholder="Try box, bag or tag" autocomplete="off" aria-controls="card-grid">
+        </label>
+        <div class="filters" role="group" aria-label="Filter examples by structure">
+          <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter" data-filter="box" aria-pressed="false">Boxes</button>
+          <button type="button" class="filter" data-filter="bag" aria-pressed="false">Bags</button>
+          <button type="button" class="filter" data-filter="other" aria-pressed="false">Other structures</button>
+        </div>
+      </div>
+      <noscript><p class="notice">JavaScript enables search and filtering. All examples and website links remain available below.</p></noscript>
+
+      <!-- These simple drawings were authored for this example. They contain no production CAD geometry. -->
+      <div class="card-grid" id="card-grid">
+        <article class="card" data-category="box" data-keywords="carton tuck box folding paperboard 纸盒 双插盒">
+          <div class="card-art" aria-hidden="true"><svg viewBox="0 0 260 160" fill="none"><path class="concept-cut" d="M65 48h40V25h50v23h40v67h-40v23h-50v-23H65V48Z"/><path class="concept-fold" d="M105 48h50v67h-50V48Zm-40 0v67m130-67v67"/></svg></div>
+          <div class="card-body"><span class="card-type">Folding carton</span><h3>Tuck-end box</h3><p>A familiar starting point for small retail packaging.</p><a class="card-link" href="https://www.isquare.xin/en/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=frontend_example&amp;utm_content=box">Explore box templates <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="card" data-category="bag" data-keywords="paper bag shopping carry handle 手提袋 纸袋">
+          <div class="card-art" aria-hidden="true"><svg viewBox="0 0 260 160" fill="none"><path class="concept-cut" d="M78 38h104v91H78V38Z"/><path class="concept-fold" d="M93 38v91m74-91v91M78 110h104"/><path class="concept-cut" d="M109 38V25a21 21 0 0 1 42 0v13"/></svg></div>
+          <div class="card-body"><span class="card-type">Paper bag</span><h3>Shopping bag</h3><p>Explore bag structures for carrying and presenting products.</p><a class="card-link" href="https://www.isquare.xin/en/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=frontend_example&amp;utm_content=bag">Explore bag templates <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="card" data-category="box" data-keywords="mailer shipping delivery folding box 飞机盒 邮寄盒">
+          <div class="card-art" aria-hidden="true"><svg viewBox="0 0 260 160" fill="none"><path class="concept-cut" d="M73 60h24V28h66v32h24v45h-24v27H97v-27H73V60Z"/><path class="concept-fold" d="M97 60h66v45H97V60Zm0 60h66"/><path class="concept-cut" d="m73 60-15 8v29l15 8m114-45 15 8v29l-15 8"/></svg></div>
+          <div class="card-body"><span class="card-type">Shipping structure</span><h3>Mailer box</h3><p>A folding structure to explore for parcel presentation.</p><a class="card-link" href="https://www.isquare.xin/en/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=frontend_example&amp;utm_content=mailer">Explore the library <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="card" data-category="other" data-keywords="tag hang label card hole 吊牌 卡片">
+          <div class="card-art" aria-hidden="true"><svg viewBox="0 0 260 160" fill="none"><path class="concept-cut" d="m105 24-24 24v88h98V48l-24-24h-50Z"/><circle class="concept-cut" cx="130" cy="43" r="5"/></svg></div>
+          <div class="card-body"><span class="card-type">Tag &amp; card</span><h3>Hang tag</h3><p>A compact card structure for product information.</p><a class="card-link" href="https://www.isquare.xin/en/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=frontend_example&amp;utm_content=tag">Explore tag templates <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="card" data-category="other" data-keywords="insert divider support fit 内衬 内托">
+          <div class="card-art" aria-hidden="true"><svg viewBox="0 0 260 160" fill="none"><path class="concept-cut" d="M70 37h120v86H70V37Z"/><rect class="concept-cut" x="103" y="56" width="54" height="48" rx="8"/><path class="concept-fold" d="M84 37v86m92-86v86"/></svg></div>
+          <div class="card-body"><span class="card-type">Insert</span><h3>Product insert</h3><p>Explore internal structures and check fit for your product.</p><a class="card-link" href="https://www.isquare.xin/en/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=frontend_example&amp;utm_content=insert">Explore insert templates <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="card" data-category="other" data-keywords="envelope sleeve document folder 封套 信封 文件">
+          <div class="card-art" aria-hidden="true"><svg viewBox="0 0 260 160" fill="none"><path class="concept-cut" d="M70 50h120v78H70V50Zm0 0 60-25 60 25"/><path class="concept-fold" d="m70 50 60 44 60-44m-120 78 45-45m75 45-45-45"/></svg></div>
+          <div class="card-body"><span class="card-type">Envelope &amp; sleeve</span><h3>Document sleeve</h3><p>A simple idea for flat products and printed materials.</p><a class="card-link" href="https://www.isquare.xin/en/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=frontend_example&amp;utm_content=sleeve">Explore sleeve templates <span aria-hidden="true">↗</span></a></div>
+        </article>
+      </div>
+      <p id="empty-state" class="empty-state" hidden>No examples match. Try another search or choose All.</p>
+      <p class="catalogue-note">These are conceptual drawings for this frontend example. Open the website for actual model geometry, available parameters and downloads.</p>
+    </section>
+
+    <section class="about wrap" id="about" aria-labelledby="about-title">
+      <div><p class="eyebrow">Small enough to understand</p><h2 id="about-title">A frontend you can learn from.</h2><p>This example shows a responsive card layout, accessible search and category filters, and clear links to the online library. It runs entirely in your browser.</p></div>
+      <div class="about-links"><a href="https://www.isquare.xin/en/guides/dxf-svg-layered-pdf">Read the file export guide <span aria-hidden="true">↗</span></a><a href="https://www.isquare.xin/en/guides/nesting-gap-and-paper">Read the nesting guide <span aria-hidden="true">↗</span></a></div>
+    </section>
+  </main>
+  <footer class="wrap"><p>Jielun Dieline Library · Frontend example</p><div><a href="https://www.isquare.xin/zh-hans/" lang="zh-Hans">简体中文网站</a><a href="https://www.isquare.xin/zh-hant/" lang="zh-Hant">繁體中文網站</a><a href="https://www.isquare.xin/en/">English website</a></div></footer>
+</body>
+</html>
